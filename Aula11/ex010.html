@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DETRAN</title>
+    <style>
+        body{
+            background-color: cadetblue;
+            color: snow;
+            font: normal 20pt teko;
+        }
+        input{
+            font: normal 18pt teko;
+            width: 100px;
+        }
+        div#res{
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Consulta de Multa</h1>
+    Velocidade do veículo: <input type="number" name="txtspeed" id="txtspeed"> Km/h
+    <input type="button" value="Verificar" onclick="calc()">
+    <div id="res">
+
+    </div>
+    <script>
+        function calc(){
+        //  var txts = window.document.getElementById('txtspeed')
+            var txts = window.document.querySelector('input#txtspeed')
+            var res = window.document.querySelector('div#res')  // id é com #, class é com .
+            var speed = Number(txts.value)
+            var qn = 0;
+            res.innerHTML = `<p>Sua velocidade é <strong>${speed}Km/h</strong></p>`
+
+            if(speed > 60){
+                var qnt = +1;
+                res.innerHTML += `<p>Você tem <strong>${qnt}</strong> multa(s) por excesso de velocidade</p>`
+            }
+
+            res.innerHTML += `<p>Dirija sempre com o cinto de segurança!</p>`
+        }
+    </script>
+</body>
+</html>
