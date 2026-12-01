@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div#area{
+            font: normal 20pt teko;
+            background: #00ced1;
+            color: snow;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+        body{
+            background-color:cadetblue;
+            color: snow;
+            font: normal 18pt teko;
+        }
+    </style>
+</head>
+<body>
+    <div id="area">
+        WHEY GRATIS
+    </div>
+
+    <script>
+        var a = window.document.getElementById('area')
+        a.addEventListener('click', clicar)
+        a.addEventListener('mouseenter', entrar)
+        a.addEventListener('mouseout', sair)
+
+        function clicar(){
+            a.innerText = 'BOMBA ENVIADA'
+            a.style.background = '#00898b'
+        }
+
+        function entrar(){
+            a.innerText = 'CLICA CLICA AGORA'
+        }
+
+        function sair(){
+            a.innerText = 'EI VOLTA AQUI'
+        }
+    </script>
+</body>
+</html>
