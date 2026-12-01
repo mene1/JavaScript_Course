@@ -1,0 +1,21 @@
+body{
+    background-color: cadetblue;
+    color: snow;
+    font: normal 16pt teko;
+    text-align: center;
+}
+
+section{
+    background: snow;
+    border-radius: 10px;
+    padding: 12px;
+    width: 500px;
+    margin: auto;
+    color: black;
+    text-align: left;
+    box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.300);
+}
+
+footer{
+    font-style: italic;
+}
